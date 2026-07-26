@@ -5,8 +5,8 @@ const resultContainer = document.querySelector(".result-container");
 
 function moveButton() {
 
-    let x = Math.floor(Math.random() * 350) -175;
-    let y = Math.floor(Math.random() * 200) -100;
+    let x = Math.floor(Math.random() * 450) -275;
+    let y = Math.floor(Math.random() * 350) -350;
     noBtn.style.transform = 'translate(${x}px, ${y}px)';
     noBtn.style.left = x + "px";
     noBtn.style.top = y + "px";
@@ -20,7 +20,7 @@ noBtn.addEventListener("touchstart", function(e){
 });
 
 yesBtn.addEventListener("click", function(){
-    noBtn.style.transform = "translate(80px, 40px)";
+    noBtn.style.transform = "translate(200px, 600px)";
     questionContainer.style.display = "none";
     resultContainer.style.display = "block";
 });
